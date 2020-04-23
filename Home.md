@@ -18,6 +18,8 @@
 
 7. berikut hasil dari codingan menggunakan sublime
 app.module.ts
+![Ng](https://user-images.githubusercontent.com/62325222/80101809-1dd34980-859c-11ea-9386-23f8ad7c7498.jpg)
+
 app.component.ts
 database.php
 tambah-alamat.component.html  
