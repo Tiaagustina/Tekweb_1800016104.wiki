@@ -21,6 +21,8 @@ app.module.ts
 ![Ng](https://user-images.githubusercontent.com/62325222/80101809-1dd34980-859c-11ea-9386-23f8ad7c7498.jpg)
 
 app.component.ts
+![Kom5](https://user-images.githubusercontent.com/62325222/80102266-b5389c80-859c-11ea-83f7-d59b82fbc9db.jpg)
+
 database.php
 tambah-alamat.component.html  
 tambah-alamat.component.ts 
