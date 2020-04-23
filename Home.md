@@ -24,10 +24,16 @@ app.component.ts
 ![Kom5](https://user-images.githubusercontent.com/62325222/80102266-b5389c80-859c-11ea-83f7-d59b82fbc9db.jpg)
 
 database.php
+![Dat](https://user-images.githubusercontent.com/62325222/80102585-29734000-859d-11ea-855e-2ceba6acaca9.jpg)
+
 tambah-alamat.component.html  
+![Php](https://user-images.githubusercontent.com/62325222/80102593-2d9f5d80-859d-11ea-97d8-9126af5eab4c.jpg)
 tambah-alamat.component.ts 
+![Tbh alamt](https://user-images.githubusercontent.com/62325222/80102597-2ed08a80-859d-11ea-874d-ad7cd4d5fdae.jpg)
+
 app.component.css 
 dialog-konfirmasi.component.html 
+
 detail-alamat.component.html 
 
 8. localhost/phpmyadmin 
