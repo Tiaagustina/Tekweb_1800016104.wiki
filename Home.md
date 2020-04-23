@@ -1,6 +1,8 @@
 
 1. Membuat folder buku-alamat via cmd/terminal ng new buku-alamat tunggu hingga selesai dan ng serve memanggil localhost:4200 
 
+![20200423_193313](https://user-images.githubusercontent.com/62325222/80100198-d481fa80-8599-11ea-8b89-70207f4a2d83.jpg)
+
 
 2. Selanjutnya buka localhost:4200 dan melakukan kodingan pada sublime
  ![3](https://user-images.githubusercontent.com/62325222/80099693-16f70780-8599-11ea-9145-fc0d6cb30186.jpg)
